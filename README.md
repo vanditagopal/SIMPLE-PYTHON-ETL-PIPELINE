@@ -18,13 +18,3 @@ The goal of this project is to simulate a **real-world ETL process** — extract
 
 ---
 
-## 🧩 **Pipeline Breakdown**
-
-### 🏗️ Extract
-- Retrieves university data from the [Hipolabs Universities API](http://universities.hipolabs.com/).
-- Implements a **retry mechanism** using `urllib3` and `HTTPAdapter` to handle transient network errors.
-- Includes a **fallback mechanism** to fetch data from a different country if the main API call fails.
-- Streams API responses to prevent memory overload.
-
-```python
-data = extract()
